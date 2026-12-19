@@ -120,7 +120,16 @@
                     height: 32rem;
                     width: 32rem;
                     margin-left: -5rem;
+                    margin-right: 2rem;
                     flex: 0 0 auto;
+
+                    &.type-normal {
+                        // The Normal Attack icon is a bit small in its viewbox, so bump it up in size
+                        // to make it look more like the others.
+                        height: 36rem;
+                        width: 36rem;
+                        margin-right: 0;
+                    }
 
                     path {
                         stroke: var(--outline-colour);
@@ -195,10 +204,25 @@
         h6 {
             padding: 2rem;
             margin: 2rem 0;
+            height: 16rem;
             font-size: 10rem;
 
             width: 100%;
-            background-color: fade(#0d660c, 30%);;
+            background-color: fade(#0d660c, 30%);
+            overflow: visible;
+
+            display: flex;
+            flex-flow: row;
+            align-items: center;
+            gap: 4rem;
+
+            &:not(:first-of-type) {
+                margin-top: 6rem;
+            }
+
+            svg {
+                height: 18rem;
+            }
         }
 
         p, ul {
